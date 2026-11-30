@@ -8,7 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        
+
         body {
             background: #0A0A12;
             color: #c8c8d4;
@@ -53,9 +53,31 @@
             letter-spacing: -0.01em;
         }
 
+        h3 {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #e0e0ec;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
         p {
             margin-bottom: 1rem;
             font-size: 0.95rem;
+        }
+
+        ul {
+            margin: 0 0 1rem 1.25rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+            font-size: 0.95rem;
+        }
+
+        strong {
+            font-weight: 500;
+            color: #e0e0ec;
         }
 
         a {
@@ -65,12 +87,6 @@
 
         a:hover {
             text-decoration: underline;
-        }
-
-        .divider {
-            border: none;
-            border-top: 1px solid #1a1a2e;
-            margin: 2.5rem 0;
         }
 
         .footer {
@@ -86,42 +102,77 @@
     <div class="container">
         <p class="subtitle">BreathShape</p>
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: March 30, 2026</p>
+        <p class="last-updated">Last updated: November 30, 2026</p>
 
-        <p>BreathShape is a breathing and meditation app developed by Yardang ("we", "us", "our"). We respect your privacy and are committed to being transparent about the data our app handles.</p>
+        <p>BreathShape is a breathing app made by Yardang ("we", "us", "our"). This policy explains what the app sends off your phone, who receives it and why, and what stays on your phone.</p>
 
-        <h2>What Data We Collect</h2>
-        <p>BreathShape collects minimal data necessary to operate the app and improve your experience. Specifically:</p>
-        <p><strong>Analytics data:</strong> We use PostHog to collect anonymous usage events such as which breathing patterns you select, session duration, and general app interactions. This helps us understand how the app is used and where to improve it. No personally identifiable information is attached to these events.</p>
-        <p><strong>Purchase data:</strong> We use RevenueCat to manage in-app subscriptions. RevenueCat processes purchase transactions and subscription status through Google Play. We do not directly handle payment information — all payment processing is handled by Google Play.</p>
-        <p><strong>Device identifiers:</strong> Anonymous device identifiers are used by PostHog and RevenueCat to associate analytics events and purchase entitlements with your device. These are not linked to your personal identity.</p>
+        <h2>The short version</h2>
+        <ul>
+            <li>There's no account to create. We never ask for your name, email, or phone number.</li>
+            <li>Your session history, custom patterns, and settings stay on your phone.</li>
+            <li>The app sends anonymous usage events to PostHog, and purchase records to RevenueCat.</li>
+            <li>Breath Detect uses the microphone on your phone only. The audio is never sent anywhere.</li>
+            <li>No ads, no advertising ID, no tracking across other apps or websites, and we never sell data.</li>
+        </ul>
 
-        <h2>Microphone Access</h2>
-        <p>BreathShape offers an optional breath detection feature that uses your device's microphone to detect breathing patterns. All audio processing happens entirely on your device in real time. No audio data is recorded, stored, or transmitted anywhere. Temporary audio data used during a session is deleted when the session ends. You can use the app without ever enabling this feature.</p>
+        <h2>What the app sends, and why</h2>
 
-        <h2>What Data We Do Not Collect</h2>
-        <p>We do not collect your name, email address, phone number, location, photos, contacts, or any other personal information. We do not require you to create an account to use BreathShape. We do not track you across other apps or websites.</p>
+        <h3>Usage analytics (PostHog)</h3>
+        <p>To learn which features people use and where the app can improve, BreathShape sends short usage events to PostHog:</p>
+        <ul>
+            <li>The app being opened, closed, installed, or updated</li>
+            <li>A breathing pattern being chosen, with the pattern's name. For patterns you create, the app sends only the word "Custom", never the name you gave it.</li>
+            <li>A session starting, with the pattern's name, its shape, and the length of one breathing cycle</li>
+            <li>A session ending, with how many seconds you practiced and whether you finished at least one cycle</li>
+            <li>The upgrade screen being opened, and a purchase being completed</li>
+        </ul>
+        <p>Each event also carries basic device information: the device's make and model, Android version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and mobile carrier name. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google account, or advertising ID, and reinstalling the app creates a new one. We don't record your screen.</p>
 
-        <h2>Data Sharing</h2>
-        <p>We share data only with the third-party services necessary to operate the app:</p>
-        <p><strong>PostHog</strong> — receives anonymous analytics events to help us understand app usage. <a href="https://posthog.com/privacy">PostHog Privacy Policy</a></p>
-        <p><strong>RevenueCat</strong> — manages subscription status and purchase validation. <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></p>
-        <p>We do not sell your data to anyone. We do not share data with advertisers.</p>
+        <h3>Purchases (RevenueCat and Google Play)</h3>
+        <p>When you buy BreathShape Pro, Google Play handles the payment. We never see your card or payment details. RevenueCat checks your purchase with Google Play so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro.</p>
 
-        <h2>Data Storage and Security</h2>
-        <p>Your breathing patterns, session history, and preferences are stored locally on your device. This data is never transmitted to our servers or any third party. All data transmitted to PostHog and RevenueCat is encrypted in transit using HTTPS.</p>
+        <h3>Your IP address and location</h3>
+        <p>Like any internet connection, PostHog and RevenueCat see your device's IP address when the app contacts them. We've set PostHog not to store it and not to use it to estimate your location. RevenueCat doesn't use it to collect your location either. The app never asks for your location.</p>
 
-        <h2>Children's Privacy</h2>
-        <p>BreathShape is not directed at children under 13. We do not knowingly collect personal information from children. The app is rated for all ages and contains no inappropriate content, but it is designed and marketed for adult users.</p>
+        <h2>Microphone (Breath Detect)</h2>
+        <p>Breath Detect is optional and off until you turn it on, and Android asks for your permission before the app can use the microphone. While Breath Detect is on, the app measures how loud your breathing is to tell when you breathe in and out. To do that, it writes the sound to a temporary file in the app's private storage on your phone, and deletes the file when Breath Detect stops. The audio is never sent anywhere, and no one listens to it. You can turn Breath Detect off at any time, or remove the microphone permission in your phone's settings.</p>
 
-        <h2>Your Rights</h2>
-        <p>Since we do not collect personal information or require accounts, there is no personal data profile to delete. Your local app data (session history, custom patterns, preferences) can be cleared by uninstalling the app or clearing app data in your device settings.</p>
+        <h2>What stays on your phone</h2>
+        <p>Your session history, totals and streak, custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.</p>
 
-        <h2>Changes to This Policy</h2>
-        <p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+        <h2>What we don't collect</h2>
+        <p>We don't collect your name, email address, phone number, contacts, photos, files, or location, and we don't use your advertising ID. BreathShape has no ads and doesn't track you across other apps or websites.</p>
+
+        <h2>Who receives data</h2>
+        <p>Only the services that run the app for us. They handle the data on our behalf and under their own privacy policies:</p>
+        <ul>
+            <li><strong>PostHog</strong>, for usage analytics, on servers in the United States. <a href="https://posthog.com/privacy">PostHog Privacy Policy</a></li>
+            <li><strong>RevenueCat</strong>, for purchases and subscriptions. <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
+            <li><strong>Google Play</strong>, for payments. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        </ul>
+        <p>We don't sell your data, and we don't share it with advertisers, data brokers, or anyone else.</p>
+
+        <h2>How long data is kept</h2>
+        <p>PostHog deletes usage events after one year. RevenueCat keeps purchase records for as long as they're needed to keep Pro working on your devices and for our accounting. Data on your phone stays there until you delete it.</p>
+
+        <h2>Security</h2>
+        <p>Everything the app sends to PostHog and RevenueCat is encrypted in transit over HTTPS.</p>
+
+        <h2>Your choices</h2>
+        <ul>
+            <li>Delete a single session in History by swiping it left, or delete your whole history from the menu in History.</li>
+            <li>Uninstalling the app, or clearing its storage in your phone's settings, removes everything stored on your phone.</li>
+            <li>Usage events and purchase records are tied only to random IDs, not to who you are, so we can't look them up by your name or email. If you have a question about them, email us.</li>
+        </ul>
+
+        <h2>Children</h2>
+        <p>BreathShape is meant for adults and is not directed at children under 13. We don't knowingly collect information from children.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>When the app's data practices change, we'll update this page and the date at the top.</p>
 
         <h2>Contact</h2>
-        <p>If you have questions about this privacy policy or the app's data practices, contact us at <a href="mailto:ardahandogru@gmail.com">ardahandogru@gmail.com</a>.</p>
+        <p>Questions about this policy or the app's data practices: <a href="mailto:ardahandogru@gmail.com">ardahandogru@gmail.com</a></p>
 
         <div class="footer">
             <p>&copy; 2026 Yardang. All rights reserved.</p>
