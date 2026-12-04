@@ -126,16 +126,16 @@
             <li>A session ending, with how many seconds you practiced, whether you finished at least one cycle, and whether you saved the session to your history</li>
             <li>The upgrade screen being opened, with which button opened it, and then closed or used to buy or restore Pro, with the plan bought (monthly, yearly, or lifetime)</li>
         </ul>
-        <p>Each event also carries basic device information: the device's make and model, Android version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and mobile carrier name. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google account, or advertising ID, and reinstalling the app creates a new one. We don't record your screen.</p>
+        <p>Each event also carries basic device information: the device's make and model, its operating system (Android or iOS) and version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and, on Android, the mobile carrier name. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google or Apple account, or advertising ID, and reinstalling the app creates a new one. We don't record your screen.</p>
 
-        <h3>Purchases (RevenueCat and Google Play)</h3>
-        <p>When you buy BreathShape Pro, Google Play handles the payment. We never see your card or payment details. RevenueCat checks your purchase with Google Play so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro.</p>
+        <h3>Purchases (RevenueCat, the App Store and Google Play)</h3>
+        <p>When you buy BreathShape Pro, the App Store (on iPhone and iPad) or Google Play (on Android) handles the payment. We never see your card or payment details. RevenueCat checks your purchase with the store so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro.</p>
 
         <h3>Your IP address and location</h3>
         <p>Like any internet connection, PostHog and RevenueCat see your device's IP address when the app contacts them. We've set PostHog not to store it and not to use it to estimate your location. RevenueCat doesn't use it to collect your location either. The app never asks for your location.</p>
 
         <h2>Microphone (Breath Detect)</h2>
-        <p>Breath Detect is optional and off until you turn it on, and Android asks for your permission before the app can use the microphone. While Breath Detect is on, the app measures how loud your breathing is to tell when you breathe in and out. To do that, it writes the sound to a temporary file in the app's private storage on your phone, and deletes the file when Breath Detect stops. The audio is never sent anywhere, and no one listens to it. You can turn Breath Detect off at any time, or remove the microphone permission in your phone's settings.</p>
+        <p>Breath Detect is optional and off until you turn it on, and your device asks for your permission before the app can use the microphone. While Breath Detect is on, the app measures how loud your breathing is to tell when you breathe in and out. To do that, it writes the sound to a temporary file in the app's private storage on your phone, and deletes the file when Breath Detect stops. The audio is never sent anywhere, and no one listens to it. You can turn Breath Detect off at any time, or remove the microphone permission in your phone's settings.</p>
 
         <h2>What stays on your phone</h2>
         <p>Your session history, totals and streak, custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.</p>
@@ -148,7 +148,8 @@
         <ul>
             <li><strong>PostHog</strong>, for usage analytics, on servers in the United States. <a href="https://posthog.com/privacy">PostHog Privacy Policy</a></li>
             <li><strong>RevenueCat</strong>, for purchases and subscriptions. <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
-            <li><strong>Google Play</strong>, for payments. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+            <li><strong>Apple</strong>, for payments on iPhone and iPad. <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></li>
+            <li><strong>Google Play</strong>, for payments on Android. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
         </ul>
         <p>We don't sell your data, and we don't share it with advertisers, data brokers, or anyone else.</p>
 
@@ -161,7 +162,7 @@
         <h2>Your choices</h2>
         <ul>
             <li>Delete a single session in History by swiping it left, or delete your whole history from the menu in History.</li>
-            <li>Uninstalling the app, or clearing its storage in your phone's settings, removes everything stored on your phone.</li>
+            <li>Uninstalling the app removes everything stored on your phone. On Android, clearing the app's storage in your phone's settings does the same.</li>
             <li>Usage events and purchase records are tied only to random IDs, not to who you are, so we can't look them up by your name or email. If you have a question about them, email us.</li>
         </ul>
 
