@@ -1,6 +1,6 @@
 # BreathShape — Privacy Policy
 
-**Last updated: December 4, 2026**
+**Last updated: December 7, 2026**
 
 > Also available as a formatted page: <https://ardahandogru.github.io/breathshape-privacy/>
 >
@@ -85,7 +85,7 @@ When the app's data practices change, we'll update this page and the date at the
 
 ## Contact
 
-Questions about this policy or the app's data practices: <ardahandogru@gmail.com>
+Questions about this policy or the app's data practices: <yardangdev@gmail.com>
 
 ---
 
