@@ -1,6 +1,6 @@
 # BreathShape — Privacy Policy
 
-**Last updated: December 7, 2026**
+**Last updated: December 9, 2026**
 
 > Also available as a formatted page: <https://ardahandogru.github.io/breathshape-privacy/>
 >
@@ -25,7 +25,7 @@ To learn which features people use and where the app can improve, BreathShape se
 - The app being opened, closed, installed, or updated
 - A breathing pattern being chosen, with the pattern's name. For patterns you create, the app sends only the word "Custom", never the name you gave it.
 - A session starting, with the pattern's name, its shape, and the length of one breathing cycle
-- A session ending, with how many seconds you practiced, whether you finished at least one cycle, and whether you saved the session to your history
+- A session ending, with how many seconds you practiced, whether you finished at least one cycle, and whether the session was saved to your history
 - The upgrade screen being opened, with which button opened it, and then closed or used to buy or restore Pro, with the plan bought (monthly, yearly, or lifetime)
 
 Each event also carries basic device information: the device's make and model, its operating system (Android or iOS) and version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and, on Android, the mobile carrier name. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google or Apple account, or advertising ID, and reinstalling the app creates a new one. We don't record your screen.
