@@ -1,6 +1,6 @@
 # BreathShape — Privacy Policy
 
-**Last updated: December 9, 2026**
+**Last updated: December 12, 2026**
 
 > Also available as a formatted page: <https://ardahandogru.github.io/breathshape-privacy/>
 >
@@ -14,7 +14,7 @@ BreathShape is a breathing app made by Yardang ("we", "us", "our"). This policy 
 - Your session history, custom patterns, and settings stay on your phone.
 - The app sends anonymous usage events to PostHog, and purchase records to RevenueCat.
 - Breath Detect uses the microphone on your phone only. The audio is never sent anywhere.
-- No ads, no advertising ID, no tracking across other apps or websites, and we never sell data.
+- No ads in the app, no advertising ID, no tracking across other apps or websites, and we never sell data.
 
 ## What the app sends, and why
 
@@ -33,6 +33,8 @@ Each event also carries basic device information: the device's make and model, i
 ### Purchases (RevenueCat, the App Store and Google Play)
 
 When you buy BreathShape Pro, the App Store (on iPhone and iPad) or Google Play (on Android) handles the payment. We never see your card or payment details. RevenueCat checks your purchase with the store so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro.
+
+On iPhone and iPad, the app also gives RevenueCat a one-time code from Apple, which RevenueCat uses to ask Apple whether you installed BreathShape after tapping one of our ads in the App Store. If you did, Apple says which ad campaign, ad group, and search keyword it was, and we use that to see whether our ads lead to people buying Pro. Apple's answer doesn't include your name, your Apple account, or an advertising ID, and it isn't used to follow you across other apps or websites.
 
 ### Your IP address and location
 
