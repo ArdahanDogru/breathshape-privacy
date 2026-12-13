@@ -127,6 +127,7 @@
             <li>A breathing pattern being chosen, with the pattern's name and which button chose it (Start, a pattern in a list or in your history, or that first question). For Start, also whether you set it to always open that pattern. For patterns you create, the app sends only the word "Custom", never the name you gave it.</li>
             <li>A session starting, with the pattern's name, its shape, and the length of one breathing cycle</li>
             <li>A session ending, with how many seconds and cycles you practiced, whether you reached the pattern's recommended number of cycles, whether you finished at least one cycle, and whether the session was saved to your history</li>
+            <li>A breath hold ending, with how many seconds it lasted, whether it was longer than your best, and how many holds are saved on the device</li>
             <li>The upgrade screen being opened, with which button opened it, and then closed or used to buy or restore Pro, with the plan bought (monthly, yearly, or lifetime) and whether it began a free trial</li>
         </ul>
         <p>Each event also carries basic device information: the device's make and model, its operating system (Android or iOS) and version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and, on Android, the mobile carrier name, along with the screen of the app it was sent from. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google or Apple account, or advertising ID, and reinstalling the app creates a new one. We don't record what's on your screen.</p>
@@ -145,7 +146,7 @@
         <p>On iPhone and iPad, saving sessions to Apple Health is optional and off until you turn it on in the app's Settings, and your device asks for your permission first. While it's on, the app adds each session you save there as Mindful Minutes: when it started and how long you breathed. If you delete a session in the app, the app deletes it there too. The app writes only this one kind of data and never reads anything from Apple Health. Nothing from it, and nothing the app writes to it, is sent to us, to PostHog or RevenueCat, or to anyone else, and none of it is used for advertising. You can turn it off in the app's Settings at any time, take back the permission in the Health app, and delete the sessions there. The Android app doesn't connect to Health Connect or any other health service.</p>
 
         <h2>What stays on your phone</h2>
-        <p>Your session history, totals and streak, custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.</p>
+        <p>Your session history, totals and streak, breath hold times, custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.</p>
 
         <h2>What we don't collect</h2>
         <p>We don't collect your name, email address, phone number, contacts, photos, files, or location, and we don't use your advertising ID. BreathShape has no ads and doesn't track you across other apps or websites.</p>
