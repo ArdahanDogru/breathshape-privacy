@@ -102,7 +102,7 @@
     <div class="container">
         <p class="subtitle">BreathShape</p>
         <h1>Privacy Policy</h1>
-        <p class="last-updated">Last updated: December 13, 2026</p>
+        <p class="last-updated">Last updated: December 14, 2026</p>
 
         <p>BreathShape is a breathing app made by Yardang ("we", "us", "our"). This policy explains what the app sends off your phone, who receives it and why, and what stays on your phone.</p>
 
@@ -110,7 +110,7 @@
         <ul>
             <li>There's no account to create. We never ask for your name, email, or phone number.</li>
             <li>Your session history, custom patterns, and settings stay on your phone.</li>
-            <li>The app sends anonymous usage events to PostHog, and purchase records to RevenueCat.</li>
+            <li>The app sends anonymous usage events to PostHog, and purchase records to RevenueCat, which passes them on to PostHog.</li>
             <li>Breath Detect uses the microphone on your phone only. The audio is never sent anywhere.</li>
             <li>On iPhone and iPad, if you turn it on, the app saves your sessions to Apple Health. It never reads anything from it.</li>
             <li>No ads in the app, no advertising ID, no tracking across other apps or websites, and we never sell data.</li>
@@ -128,12 +128,12 @@
             <li>A session starting, with the pattern's name, its shape, and the length of one breathing cycle</li>
             <li>A session ending, with how many seconds and cycles you practiced, whether you reached the pattern's recommended number of cycles, whether you finished at least one cycle, and whether the session was saved to your history</li>
             <li>A breath hold ending, with how many seconds it lasted, whether it was longer than your best, and how many holds are saved on the device</li>
-            <li>The upgrade screen being opened, with which button opened it, and then closed or used to buy or restore Pro, with the plan bought (monthly, yearly, or lifetime) and whether it began a free trial</li>
+            <li>The upgrade screen being opened, with which button opened it; which plan you tap there (monthly, yearly, or lifetime); its buy button being tapped, and whether the store's purchase window was then closed without buying or failed, with the store's error code; and the upgrade screen being closed or used to buy or restore Pro, with the plan bought and whether it began a free trial</li>
         </ul>
         <p>Each event also carries basic device information: the device's make and model, its operating system (Android or iOS) and version, app version, language, time zone, screen size, network type (Wi-Fi or mobile data), and, on Android, the mobile carrier name, along with the screen of the app it was sent from. Events are tied to a random ID that the app creates when it is installed. That ID is not linked to your name, email, Google or Apple account, or advertising ID, and reinstalling the app creates a new one. We don't record what's on your screen.</p>
 
         <h3>Purchases (RevenueCat, the App Store and Google Play)</h3>
-        <p>When you buy BreathShape Pro, the App Store (on iPhone and iPad) or Google Play (on Android) handles the payment. We never see your card or payment details. RevenueCat checks your purchase with the store so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro.</p>
+        <p>When you buy BreathShape Pro, the App Store (on iPhone and iPad) or Google Play (on Android) handles the payment. We never see your card or payment details. RevenueCat checks your purchase with the store so the app can unlock Pro and restore it on a new device. RevenueCat receives what you bought and when, your subscription's status and renewal dates, your store's country and currency, basic device information, and a random ID the app creates for this purpose. We also use these records to see how many people buy Pro. RevenueCat passes them on to PostHog (a purchase, a free trial starting, ending or becoming a paid subscription, a renewal, a cancellation, and the price), tied to the random ID of the app's usage events rather than to you, so we can see which parts of the app lead people to Pro and how many free trials become subscriptions.</p>
         <p>On iPhone and iPad, the app also gives RevenueCat a one-time code from Apple, which RevenueCat uses to ask Apple whether you installed BreathShape after tapping one of our ads in the App Store. If you did, Apple says which ad campaign, ad group, and search keyword it was, and we use that to see whether our ads lead to people buying Pro. Apple's answer doesn't include your name, your Apple account, or an advertising ID, and it isn't used to follow you across other apps or websites.</p>
 
         <h3>Your IP address and location</h3>
