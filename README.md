@@ -2,9 +2,9 @@
 
 **Last updated: December 12, 2026**
 
-> Also available as a formatted page: <https://ardahandogru.github.io/breathshape-privacy/>
+> Also available as a formatted page: <https://breathshape.github.io/privacy/>, and at its first address, <https://ardahandogru.github.io/breathshape-privacy/>, which the stores and the app link to.
 >
-> `index.html` is the published page and `privacy-policy.html` is an identical copy. Keep all three files in step.
+> `index.html` is the published page and `privacy-policy.html` is an identical copy. Keep all three files in step. The page at breathshape.github.io/privacy/ is a copy of `index.html`, taken from here every day by that site's `sync-privacy.yml`: never edit it there.
 
 BreathShape is a breathing app made by Yardang ("we", "us", "our"). This policy explains what the app sends off your phone, who receives it and why, and what stays on your phone.
 
@@ -36,9 +36,13 @@ When you buy BreathShape Pro, the App Store (on iPhone and iPad) or Google Play 
 
 On iPhone and iPad, the app also gives RevenueCat a one-time code from Apple, which RevenueCat uses to ask Apple whether you installed BreathShape after tapping one of our ads in the App Store. If you did, Apple says which ad campaign, ad group, and search keyword it was, and we use that to see whether our ads lead to people buying Pro. Apple's answer doesn't include your name, your Apple account, or an advertising ID, and it isn't used to follow you across other apps or websites.
 
+### The BreathShape website
+
+When you tap a store button on breathshape.github.io, or a link of ours there sends you on to your store, the site sends one event to PostHog: which page it was, which store, the name of the link's campaign (such as the page or the pin it came from), the site's address, and the time. PostHog works out your country from your IP address, adds it to the event, and then discards the IP address without storing it. The site sets no cookies, stores nothing in your browser for this, and doesn't record who you are: PostHog needs an ID on every event, so each tap gets a new random one that isn't used again. It isn't connected to the app or to the app's random ID. We use this to see which pages lead people to the app. GitHub hosts the site and, like most web hosts, logs visitors' IP addresses for security. We don't have access to those logs.
+
 ### Your IP address and location
 
-Like any internet connection, PostHog and RevenueCat see your device's IP address when the app contacts them. We've set PostHog not to store it and not to use it to estimate your location. RevenueCat doesn't use it to collect your location either. The app never asks for your location.
+Like any internet connection, PostHog and RevenueCat see your device's IP address when the app contacts them. We've set PostHog not to store it and, for the app, not to use it to estimate your location. For a tap on a store button on our website, PostHog uses it once to work out the country, as described above. RevenueCat doesn't use it to collect your location either. The app never asks for your location.
 
 ## Microphone (Breath Detect)
 
