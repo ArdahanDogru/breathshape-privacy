@@ -1,6 +1,6 @@
 # BreathShape — Privacy Policy
 
-**Last updated: December 12, 2026**
+**Last updated: December 30, 2026**
 
 > Also available as a formatted page: <https://breathshape.github.io/privacy/>, and at its first address, <https://ardahandogru.github.io/breathshape-privacy/>, which the stores and the app link to.
 >
@@ -50,7 +50,7 @@ Breath Detect is optional and off until you turn it on, and your device asks for
 
 ## What stays on your phone
 
-Your session history, totals and streak, custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.
+Your session history, totals and streak, your plan and the answers behind it (all but the one named above), custom patterns (including their names), and settings are stored only on your phone. They are never sent to us or to anyone else. The usage events described above are sent separately and contain only what is listed there.
 
 ## What we don't collect
 
